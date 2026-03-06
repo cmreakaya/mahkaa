@@ -1,0 +1,77 @@
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: #f4f3f2;
+    color: #231f20;
+}
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+.logo img {
+    width: 50px;
+    height: 50px;
+    margin-right: 10px;
+}
+
+.brand {
+    font-family: 'Maharlik', serif;
+    font-size: 24px;
+    color: #231f20;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+}
+
+.nav-links li {
+    margin-left: 20px;
+}
+
+.nav-links a {
+    color: #231f20;
+    font-weight: bold;
+    text-align: center;
+}
+/*Menu navbar*/
+.menulink {
+    list-style: none;
+    display: flex;
+    color: #231f20;
+    font-weight: bold;
+}
+
+/*Card Tasarımı*/
+.buton2 {
+    border-radius: 5px;
+    font-weight: bold;
+    transition: background-color 0.3s ease;
+    background-color: #561C24;
+    width: 200px;
+    height: 35px;
+    color: white;
+}
+
+.buton2:hover {
+    opacity: 0.9;
+    background-color: #E8D8C4;
+    color: #231f20;
+}
+/*Favoriler kısmı*/
+#silbutonu{
+    width: 100px;
+}
+#geributonu{
+    width: 100px;
+    margin-top: 50px ;
+}
+/*sepet görünümü*/
+.sepetimg{
+    width: 70px;
+    height: auto;
+}

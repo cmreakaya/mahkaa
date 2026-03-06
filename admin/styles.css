@@ -1,0 +1,32 @@
+body {
+    padding-top: 50px;
+    padding-left: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+}
+.kutu{
+    width: 200px;
+}
+.buton{
+    width: 200px;
+    background-color: #697565;
+    border-radius: 8px;
+    color: aliceblue;
+}
+button:hover {
+    background-color: #561C24;
+}
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+    font-size: 14px;
+    color: #555;
+    padding-top: 5px;
+}
+.checkbox-container input {
+    margin-right: 8px;
+}

@@ -1,8 +1,0 @@
-- [x] Add enctype="multipart/form-data" to the form for file upload
-- [x] Add database insert query in ADD section after successful file upload
-- [x] Update UPDATE query to include home field
-- [x] Add 'Anasayfada' column to the table header
-- [x] Add home checkbox to the edit form in the table row
-- [x] Fix missing closing brace in ADD section
-- [x] Add missing closing </html> tag
-- [x] Add opening <div> tag
